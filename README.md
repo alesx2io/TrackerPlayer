@@ -29,9 +29,7 @@
 | Platform | File | Notes |
 |---|---|---|
 | 🤖 **Android** | `TrackerPlayer-android-<version>.apk` | Open it on your phone and allow the install |
-| 🍎 **iOS — full** | `TrackerPlayer-ios-<version>.ipa` | App, widgets, Share extension, Siri |
-| 🍎 **iOS — widget** | `TrackerPlayer-ios-<version>-widget.ipa` | App and widgets: fewer app IDs, easier with a free Apple account |
-| 🍎 **iOS — lite** | `TrackerPlayer-ios-<version>-lite.ipa` | App only |
+| 🍎 **iOS** | `TrackerPlayer-ios-<version>.ipa` | App, widgets, Share extension, Siri |
 
 👉 Everything is in **[Releases](https://github.com/alesx2io/TrackerPlayer/releases/latest)**, with SHA-256 checksums.
 
