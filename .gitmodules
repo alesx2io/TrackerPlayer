@@ -1,0 +1,8 @@
+[submodule "android"]
+	path = android
+	url = https://github.com/alesx2io/TrackerPlayer-Android.git
+	branch = tracker
+[submodule "ios"]
+	path = ios
+	url = https://github.com/alesx2io/TrackerPlayer-iOS.git
+	branch = tracker
