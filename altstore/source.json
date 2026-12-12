@@ -26,6 +26,15 @@
       ],
       "versions": [
         {
+          "version": "1.3.9",
+          "buildVersion": "85",
+          "date": "2026-12-12",
+          "localizedDescription": "Streaming like Android: songs start right away, the next one is prefetched. Native section menu, one search per screen, search in Settings, light theme fixes.",
+          "downloadURL": "https://github.com/alesx2io/TrackerPlayer/releases/download/v2026.12.12c/TrackerPlayer-ios-1.3.9.ipa",
+          "size": 29593584,
+          "minOSVersion": "18.5"
+        },
+        {
           "version": "1.3.8",
           "buildVersion": "84",
           "date": "2026-12-12",
@@ -35,11 +44,11 @@
           "minOSVersion": "18.5"
         }
       ],
-      "version": "1.3.8",
+      "version": "1.3.9",
       "versionDate": "2026-12-12",
-      "versionDescription": "In-app update check and SideStore/AltStore source. Color and widget fixes.",
-      "downloadURL": "https://github.com/alesx2io/TrackerPlayer/releases/download/v2026.12.12/TrackerPlayer-ios-1.3.8.ipa",
-      "size": 29478716,
+      "versionDescription": "Streaming like Android: songs start right away, the next one is prefetched. Native section menu, one search per screen, search in Settings, light theme fixes.",
+      "downloadURL": "https://github.com/alesx2io/TrackerPlayer/releases/download/v2026.12.12c/TrackerPlayer-ios-1.3.9.ipa",
+      "size": 29593584,
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups"
