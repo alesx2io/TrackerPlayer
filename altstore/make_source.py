@@ -45,7 +45,7 @@ app = {
         "playlists, Apple Music style widgets and Liquid Glass.\n\n"
         "Unofficial fan project, not affiliated with Ye, his labels or yetracker.cc. No media is hosted here."
     ),
-    "iconURL": f"{RAW}/altstore/icon.png",
+    "iconURL": f"{RAW}/altstore/ye-player-icon.png",
     "tintColor": "#B41592",
     "category": "entertainment",
     "screenshots": [f"{RAW}/docs/screenshots/{s}.jpg" for s in SHOTS],
@@ -70,7 +70,7 @@ source = {
     "identifier": "io.github.alesx2io.trackerplayer",
     "subtitle": "Ye Player for iOS",
     "description": "Official source of Ye Player (Tracker Player) builds.",
-    "iconURL": f"{RAW}/altstore/icon.png",
+    "iconURL": f"{RAW}/altstore/ye-player-icon.png",
     "website": "https://github.com/alesx2io/TrackerPlayer",
     "tintColor": "#B41592",
     "apps": [app],

@@ -3,7 +3,7 @@
   "identifier": "io.github.alesx2io.trackerplayer",
   "subtitle": "Ye Player for iOS",
   "description": "Official source of Ye Player (Tracker Player) builds.",
-  "iconURL": "https://raw.githubusercontent.com/alesx2io/TrackerPlayer/main/altstore/icon.png",
+  "iconURL": "https://raw.githubusercontent.com/alesx2io/TrackerPlayer/main/altstore/ye-player-icon.png",
   "website": "https://github.com/alesx2io/TrackerPlayer",
   "tintColor": "#B41592",
   "apps": [
@@ -13,7 +13,7 @@
       "developerName": "alesx2io",
       "subtitle": "Unofficial player for the Ye tracker",
       "localizedDescription": "Ye Player is an unofficial, open-source music player for the community-run Ye tracker (yetracker.cc): every section and era, filters in every search, offline downloads, playlists, Apple Music style widgets and Liquid Glass.\n\nUnofficial fan project, not affiliated with Ye, his labels or yetracker.cc. No media is hosted here.",
-      "iconURL": "https://raw.githubusercontent.com/alesx2io/TrackerPlayer/main/altstore/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/alesx2io/TrackerPlayer/main/altstore/ye-player-icon.png",
       "tintColor": "#B41592",
       "category": "entertainment",
       "screenshots": [
