@@ -31,6 +31,23 @@
 | 🤖 **Android** | `TrackerPlayer-android-<version>.apk` | Open it on your phone and allow the install |
 | 🍎 **iOS** | `TrackerPlayer-ios-<version>.ipa` | App, widgets, Share extension, Siri |
 
+### 📲 iOS: SideStore / AltStore source
+
+Add the Ye Player source and get every iOS update right inside SideStore or AltStore:
+
+```
+https://raw.githubusercontent.com/alesx2io/TrackerPlayer/main/altstore/source.json
+```
+
+- **SideStore** › *Sources* › **+** › paste the link
+- **AltStore** › *Browse* › *Sources* › **+** › paste the link
+- or from Ye Player itself: *Settings › Updates › Add to SideStore / AltStore*
+
+### 🔄 Updates
+
+- 🤖 **Android** — *Settings › Updates*: **Automatic** (downloads and installs by itself), **Ask when I open the app**, or **Manual** with *Check for updates*. Everything happens inside the app.
+- 🍎 **iOS** — *Settings › Updates*: *Check for updates*, and a toggle to be told about new versions when the app opens. The IPA opens straight from the app, or update from the SideStore/AltStore source.
+
 👉 Everything is in **[Releases](https://github.com/alesx2io/TrackerPlayer/releases/latest)**, with SHA-256 checksums.
 
 > [!TIP]

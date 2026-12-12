@@ -1,0 +1,54 @@
+{
+  "name": "Ye Player",
+  "identifier": "io.github.alesx2io.trackerplayer",
+  "subtitle": "Ye Player for iOS",
+  "description": "Official source of Ye Player (Tracker Player) builds.",
+  "iconURL": "https://raw.githubusercontent.com/alesx2io/TrackerPlayer/main/altstore/icon.png",
+  "website": "https://github.com/alesx2io/TrackerPlayer",
+  "tintColor": "#B41592",
+  "apps": [
+    {
+      "name": "Ye Player",
+      "bundleIdentifier": "app.yeplayer.ios",
+      "developerName": "alesx2io",
+      "subtitle": "Unofficial player for the Ye tracker",
+      "localizedDescription": "Ye Player is an unofficial, open-source music player for the community-run Ye tracker (yetracker.cc): every section and era, filters in every search, offline downloads, playlists, Apple Music style widgets and Liquid Glass.\n\nUnofficial fan project, not affiliated with Ye, his labels or yetracker.cc. No media is hosted here.",
+      "iconURL": "https://raw.githubusercontent.com/alesx2io/TrackerPlayer/main/altstore/icon.png",
+      "tintColor": "#B41592",
+      "category": "entertainment",
+      "screenshots": [
+        "https://raw.githubusercontent.com/alesx2io/TrackerPlayer/main/docs/screenshots/ios-tracker.jpg",
+        "https://raw.githubusercontent.com/alesx2io/TrackerPlayer/main/docs/screenshots/ios-era.jpg",
+        "https://raw.githubusercontent.com/alesx2io/TrackerPlayer/main/docs/screenshots/ios-songs.jpg",
+        "https://raw.githubusercontent.com/alesx2io/TrackerPlayer/main/docs/screenshots/ios-player.jpg",
+        "https://raw.githubusercontent.com/alesx2io/TrackerPlayer/main/docs/screenshots/ios-search-filters.jpg",
+        "https://raw.githubusercontent.com/alesx2io/TrackerPlayer/main/docs/screenshots/ios-playlist-sheet.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.3.8",
+          "buildVersion": "84",
+          "date": "2026-12-12",
+          "localizedDescription": "In-app update check and SideStore/AltStore source. Color and widget fixes.",
+          "downloadURL": "https://github.com/alesx2io/TrackerPlayer/releases/download/v2026.12.12/TrackerPlayer-ios-1.3.8.ipa",
+          "size": 29478716,
+          "minOSVersion": "18.5"
+        }
+      ],
+      "version": "1.3.8",
+      "versionDate": "2026-12-12",
+      "versionDescription": "In-app update check and SideStore/AltStore source. Color and widget fixes.",
+      "downloadURL": "https://github.com/alesx2io/TrackerPlayer/releases/download/v2026.12.12/TrackerPlayer-ios-1.3.8.ipa",
+      "size": 29478716,
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSSiriUsageDescription": "Play your music by voice with Siri."
+        }
+      }
+    }
+  ],
+  "news": []
+}
