@@ -26,6 +26,15 @@
       ],
       "versions": [
         {
+          "version": "1.4.0",
+          "buildVersion": "86",
+          "date": "2026-12-15",
+          "localizedDescription": "Playback speed, crossfade, equalizer while streaming, sleep timer at the end of the song. Stats, bookmarks, backup, song editing, Samples, Control Center controls. Important fix: the daily library cleanup no longer removes songs you had only streamed.",
+          "downloadURL": "https://github.com/alesx2io/TrackerPlayer/releases/download/v2026.12.15/TrackerPlayer-ios-1.4.0.ipa",
+          "size": 30120876,
+          "minOSVersion": "18.5"
+        },
+        {
           "version": "1.3.9",
           "buildVersion": "85",
           "date": "2026-12-12",
@@ -44,11 +53,11 @@
           "minOSVersion": "18.5"
         }
       ],
-      "version": "1.3.9",
-      "versionDate": "2026-12-12",
-      "versionDescription": "Streaming like Android: songs start right away, the next one is prefetched. Native section menu, one search per screen, search in Settings, light theme fixes.",
-      "downloadURL": "https://github.com/alesx2io/TrackerPlayer/releases/download/v2026.12.12c/TrackerPlayer-ios-1.3.9.ipa",
-      "size": 29593584,
+      "version": "1.4.0",
+      "versionDate": "2026-12-15",
+      "versionDescription": "Playback speed, crossfade, equalizer while streaming, sleep timer at the end of the song. Stats, bookmarks, backup, song editing, Samples, Control Center controls. Important fix: the daily library cleanup no longer removes songs you had only streamed.",
+      "downloadURL": "https://github.com/alesx2io/TrackerPlayer/releases/download/v2026.12.15/TrackerPlayer-ios-1.4.0.ipa",
+      "size": 30120876,
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups"
